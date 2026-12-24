@@ -1,0 +1,31 @@
+aid: eloqra-app
+name: Eloqra
+description: 'Eloqra is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/eloqra-app/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://eloqra.app
+- type: Documentation
+  url: https://eloqra.app/docs/api
+x-submission-notes: 'OWNER SUBMISSION. Eloqra is live chat with an AI assistant for your website. The
+  API creates projects and returns the widget''s embed snippet. OpenAPI: https://eloqra.app/openapi.json
+  . MCP server: https://api.eloqra.app/mcp (docs: https://eloqra.app/docs/mcp). llms.txt: https://eloqra.app/llms.txt
+  . Please list the Eloqra API and the MCP server.'
+x-submission-probe: 2026-12-24 root 200, invented path 404; docs-given 200 html 59998; https://eloqra.app/openapi.json
+  200 openapi ops~6; https://api.eloqra.app/mcp 405  0; https://eloqra.app/docs/mcp 200 html 60000
