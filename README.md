@@ -64,13 +64,81 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Eloqra is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+Eloqra is a live chat widget for websites, aimed at founders and small teams. Visitors' chats are answered by an AI assistant (on paid plans) that reads the owner's website, or by a person from the web inbox or from Telegram, including a Telegram Mini App. Developers and AI agents can use the public REST API at api.eloqra.app/v1 to create an account, create projects and fetch the widget's embed snippet, and a remote MCP server at api.eloqra.app/mcp exposes tools for listing and answering chats and configuring the widget.
 
-**Areas:** Company
+**Areas:** Company · Live Chat · Customer Support · Chat Widget · Artificial Intelligence · Telegram · MCP
 
 ## Eloqra on APIs.io
 
 Everything profiled for Eloqra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/eloqra-app/](https://apis.io/providers/eloqra-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Eloqra MCP Server](https://apis.io/apis/eloqra-app/eloqra-mcp-server/) — Remote MCP server over streamable HTTP for reading and answering chats, configuring the widget and writing the AI assistant's knowledge. Clients sign in…
+- [Eloqra Auth API](https://apis.io/apis/eloqra-app/eloqra-app-auth-api/) — The Auth API from Eloqra, for auth.
+- [Eloqra Me API](https://apis.io/apis/eloqra-app/eloqra-app-me-api/) — The Me API from Eloqra, for me.
+- [Eloqra Projects API](https://apis.io/apis/eloqra-app/eloqra-app-projects-api/) — The Projects API from Eloqra, for projects.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Eloqra App Webhooks](https://apis.io/asyncapis/eloqra-app/eloqra-app-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Eloqra Agentic Access](https://apis.io/agentic-access/eloqra-app/eloqra-app-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [AgentInitExistingAccount](https://apis.io/schemas/eloqra-app/eloqra-app-agent-init-existing-account/)
+- [AgentInitNewAccount](https://apis.io/schemas/eloqra-app/eloqra-app-agent-init-new-account/)
+- [Project](https://apis.io/schemas/eloqra-app/eloqra-app-project/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Eloqra App Context](https://apis.io/jsonld/eloqra-app/eloqra-app-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Eloqra Openapi Overlay](https://apis.io/overlays/eloqra-app/eloqra-app-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Eloqra API Rules](https://apis.io/rules/eloqra-app/eloqra-app-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Eloqra Authentication](https://apis.io/security/eloqra-app/eloqra-app-authentication/)
+- [Eloqra Domain Security](https://apis.io/security/eloqra-app/eloqra-app-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Eloqra Plans Pricing](https://apis.io/plans/eloqra-app/eloqra-app-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Eloqra Rate Limits](https://apis.io/rate-limits/eloqra-app/eloqra-app-rate-limits/)
 
 ## Where to find this API
 
@@ -78,10 +146,61 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://eloqra.app)
 - [Documentation](https://eloqra.app/docs/api)
+- [Getting started](https://eloqra.app/docs/getting-started)
+- [API reference](https://eloqra.app/docs/api)
+- [Pricing](https://eloqra.app/pricing)
+- [Changelog](https://eloqra.app/changelog)
+- [Blog](https://eloqra.app/blog)
+- [Terms of service](https://eloqra.app/terms)
+- [Privacy policy](https://eloqra.app/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/eloqra-app/](https://apis.io/providers/eloqra-app/).
+**Kin Score 62.4** — strong · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 69.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 47.1 |
+| Developer ergonomics | 56.4 |
+| Access clarity | 48.5 |
+
+**Agent readiness 63.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/eloqra-app/](https://apis.io/providers/eloqra-app/).
 
 ## How this profile is made
 
